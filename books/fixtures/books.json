@@ -1,0 +1,1502 @@
+[
+  {
+    "model": "books.book",
+    "pk": 1,
+    "fields": {
+      "title": "Book Title 1",
+      "author": "Lisa Anderson",
+      "published_date": "2023-11-25",
+      "isbn": "9780000000001",
+      "price": "90.04",
+      "category": "Technology",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426665",
+      "updated_at": "2025-11-18T13:58:00.426675"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 2,
+    "fields": {
+      "title": "Book Title 2",
+      "author": "Daniel White",
+      "published_date": "2022-12-18",
+      "isbn": "9780000000002",
+      "price": "13.25",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426689",
+      "updated_at": "2025-11-18T13:58:00.426691"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 3,
+    "fields": {
+      "title": "Book Title 3",
+      "author": "Matthew Martin",
+      "published_date": "2021-07-13",
+      "isbn": "9780000000003",
+      "price": "98.91",
+      "category": "Biography",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426701",
+      "updated_at": "2025-11-18T13:58:00.426702"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 4,
+    "fields": {
+      "title": "Book Title 4",
+      "author": "Sarah Davis",
+      "published_date": "2020-10-06",
+      "isbn": "9780000000004",
+      "price": "95.02",
+      "category": "Fantasy",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426711",
+      "updated_at": "2025-11-18T13:58:00.426713"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 5,
+    "fields": {
+      "title": "Book Title 5",
+      "author": "Sarah Davis",
+      "published_date": "2022-07-03",
+      "isbn": "9780000000005",
+      "price": "57.82",
+      "category": "Science",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426721",
+      "updated_at": "2025-11-18T13:58:00.426724"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 6,
+    "fields": {
+      "title": "Book Title 6",
+      "author": "Nancy Harris",
+      "published_date": "2023-12-24",
+      "isbn": "9780000000006",
+      "price": "86.00",
+      "category": "Science",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426733",
+      "updated_at": "2025-11-18T13:58:00.426735"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 7,
+    "fields": {
+      "title": "Book Title 7",
+      "author": "Jane Doe",
+      "published_date": "2023-10-31",
+      "isbn": "9780000000007",
+      "price": "29.34",
+      "category": "Fantasy",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426744",
+      "updated_at": "2025-11-18T13:58:00.426745"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 8,
+    "fields": {
+      "title": "Book Title 8",
+      "author": "Matthew Martin",
+      "published_date": "2021-03-17",
+      "isbn": "9780000000008",
+      "price": "45.34",
+      "category": "Technology",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426753",
+      "updated_at": "2025-11-18T13:58:00.426755"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 9,
+    "fields": {
+      "title": "Book Title 9",
+      "author": "Robert Johnson",
+      "published_date": "2020-04-03",
+      "isbn": "9780000000009",
+      "price": "32.94",
+      "category": "Biography",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426763",
+      "updated_at": "2025-11-18T13:58:00.426765"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 10,
+    "fields": {
+      "title": "Book Title 10",
+      "author": "Matthew Martin",
+      "published_date": "2022-11-02",
+      "isbn": "9780000000010",
+      "price": "30.79",
+      "category": "Science",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426774",
+      "updated_at": "2025-11-18T13:58:00.426776"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 11,
+    "fields": {
+      "title": "Book Title 11",
+      "author": "Emily Williams",
+      "published_date": "2021-07-09",
+      "isbn": "9780000000011",
+      "price": "94.39",
+      "category": "History",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426785",
+      "updated_at": "2025-11-18T13:58:00.426786"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 12,
+    "fields": {
+      "title": "Book Title 12",
+      "author": "Emily Williams",
+      "published_date": "2021-10-09",
+      "isbn": "9780000000012",
+      "price": "72.94",
+      "category": "History",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426795",
+      "updated_at": "2025-11-18T13:58:00.426796"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 13,
+    "fields": {
+      "title": "Book Title 13",
+      "author": "Matthew Martin",
+      "published_date": "2022-08-23",
+      "isbn": "9780000000013",
+      "price": "63.59",
+      "category": "Fantasy",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426807",
+      "updated_at": "2025-11-18T13:58:00.426809"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 14,
+    "fields": {
+      "title": "Book Title 14",
+      "author": "Christopher Moore",
+      "published_date": "2023-04-13",
+      "isbn": "9780000000014",
+      "price": "48.61",
+      "category": "Technology",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426818",
+      "updated_at": "2025-11-18T13:58:00.426819"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 15,
+    "fields": {
+      "title": "Book Title 15",
+      "author": "Christopher Moore",
+      "published_date": "2021-04-09",
+      "isbn": "9780000000015",
+      "price": "43.88",
+      "category": "Non-Fiction",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426827",
+      "updated_at": "2025-11-18T13:58:00.426828"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 16,
+    "fields": {
+      "title": "Book Title 16",
+      "author": "Emily Williams",
+      "published_date": "2022-08-29",
+      "isbn": "9780000000016",
+      "price": "46.03",
+      "category": "Fantasy",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426837",
+      "updated_at": "2025-11-18T13:58:00.426839"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 17,
+    "fields": {
+      "title": "Book Title 17",
+      "author": "Emily Williams",
+      "published_date": "2021-09-11",
+      "isbn": "9780000000017",
+      "price": "61.21",
+      "category": "Science",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426847",
+      "updated_at": "2025-11-18T13:58:00.426848"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 18,
+    "fields": {
+      "title": "Book Title 18",
+      "author": "Mary Thomas",
+      "published_date": "2021-10-06",
+      "isbn": "9780000000018",
+      "price": "27.54",
+      "category": "Science",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426857",
+      "updated_at": "2025-11-18T13:58:00.426858"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 19,
+    "fields": {
+      "title": "Book Title 19",
+      "author": "James Taylor",
+      "published_date": "2023-12-31",
+      "isbn": "9780000000019",
+      "price": "68.03",
+      "category": "Romance",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426867",
+      "updated_at": "2025-11-18T13:58:00.426869"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 20,
+    "fields": {
+      "title": "Book Title 20",
+      "author": "Mary Thomas",
+      "published_date": "2021-12-29",
+      "isbn": "9780000000020",
+      "price": "36.78",
+      "category": "Romance",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426877",
+      "updated_at": "2025-11-18T13:58:00.426879"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 21,
+    "fields": {
+      "title": "Book Title 21",
+      "author": "Jane Doe",
+      "published_date": "2020-08-03",
+      "isbn": "9780000000021",
+      "price": "19.07",
+      "category": "Mystery",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426887",
+      "updated_at": "2025-11-18T13:58:00.426889"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 22,
+    "fields": {
+      "title": "Book Title 22",
+      "author": "Emily Williams",
+      "published_date": "2023-08-18",
+      "isbn": "9780000000022",
+      "price": "33.10",
+      "category": "History",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426897",
+      "updated_at": "2025-11-18T13:58:00.426899"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 23,
+    "fields": {
+      "title": "Book Title 23",
+      "author": "Lisa Anderson",
+      "published_date": "2020-05-15",
+      "isbn": "9780000000023",
+      "price": "22.59",
+      "category": "Technology",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426910",
+      "updated_at": "2025-11-18T13:58:00.426911"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 24,
+    "fields": {
+      "title": "Book Title 24",
+      "author": "Christopher Moore",
+      "published_date": "2023-01-05",
+      "isbn": "9780000000024",
+      "price": "23.06",
+      "category": "Fantasy",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426921",
+      "updated_at": "2025-11-18T13:58:00.426922"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 25,
+    "fields": {
+      "title": "Book Title 25",
+      "author": "David Wilson",
+      "published_date": "2022-04-26",
+      "isbn": "9780000000025",
+      "price": "75.41",
+      "category": "Mystery",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426932",
+      "updated_at": "2025-11-18T13:58:00.426933"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 26,
+    "fields": {
+      "title": "Book Title 26",
+      "author": "John Smith",
+      "published_date": "2023-09-02",
+      "isbn": "9780000000026",
+      "price": "33.45",
+      "category": "Technology",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426943",
+      "updated_at": "2025-11-18T13:58:00.426944"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 27,
+    "fields": {
+      "title": "Book Title 27",
+      "author": "Nancy Harris",
+      "published_date": "2021-05-03",
+      "isbn": "9780000000027",
+      "price": "68.30",
+      "category": "Mystery",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426953",
+      "updated_at": "2025-11-18T13:58:00.426954"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 28,
+    "fields": {
+      "title": "Book Title 28",
+      "author": "Michael Brown",
+      "published_date": "2020-10-22",
+      "isbn": "9780000000028",
+      "price": "71.07",
+      "category": "Mystery",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426962",
+      "updated_at": "2025-11-18T13:58:00.426964"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 29,
+    "fields": {
+      "title": "Book Title 29",
+      "author": "John Smith",
+      "published_date": "2020-01-03",
+      "isbn": "9780000000029",
+      "price": "21.43",
+      "category": "Science",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.426972",
+      "updated_at": "2025-11-18T13:58:00.426974"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 30,
+    "fields": {
+      "title": "Book Title 30",
+      "author": "Christopher Moore",
+      "published_date": "2021-11-14",
+      "isbn": "9780000000030",
+      "price": "36.73",
+      "category": "Non-Fiction",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426982",
+      "updated_at": "2025-11-18T13:58:00.426987"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 31,
+    "fields": {
+      "title": "Book Title 31",
+      "author": "Michael Brown",
+      "published_date": "2023-04-28",
+      "isbn": "9780000000031",
+      "price": "72.02",
+      "category": "Romance",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.426995",
+      "updated_at": "2025-11-18T13:58:00.426996"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 32,
+    "fields": {
+      "title": "Book Title 32",
+      "author": "Christopher Moore",
+      "published_date": "2020-01-27",
+      "isbn": "9780000000032",
+      "price": "47.02",
+      "category": "History",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427004",
+      "updated_at": "2025-11-18T13:58:00.427005"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 33,
+    "fields": {
+      "title": "Book Title 33",
+      "author": "Jane Doe",
+      "published_date": "2022-04-09",
+      "isbn": "9780000000033",
+      "price": "69.90",
+      "category": "Romance",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427014",
+      "updated_at": "2025-11-18T13:58:00.427015"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 34,
+    "fields": {
+      "title": "Book Title 34",
+      "author": "Sarah Davis",
+      "published_date": "2020-11-20",
+      "isbn": "9780000000034",
+      "price": "30.66",
+      "category": "Fiction",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427025",
+      "updated_at": "2025-11-18T13:58:00.427026"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 35,
+    "fields": {
+      "title": "Book Title 35",
+      "author": "David Wilson",
+      "published_date": "2020-09-09",
+      "isbn": "9780000000035",
+      "price": "72.00",
+      "category": "History",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427035",
+      "updated_at": "2025-11-18T13:58:00.427036"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 36,
+    "fields": {
+      "title": "Book Title 36",
+      "author": "Robert Johnson",
+      "published_date": "2023-02-14",
+      "isbn": "9780000000036",
+      "price": "99.18",
+      "category": "Science",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427044",
+      "updated_at": "2025-11-18T13:58:00.427046"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 37,
+    "fields": {
+      "title": "Book Title 37",
+      "author": "Nancy Harris",
+      "published_date": "2021-06-12",
+      "isbn": "9780000000037",
+      "price": "29.69",
+      "category": "Fantasy",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427055",
+      "updated_at": "2025-11-18T13:58:00.427056"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 38,
+    "fields": {
+      "title": "Book Title 38",
+      "author": "Sarah Davis",
+      "published_date": "2023-11-08",
+      "isbn": "9780000000038",
+      "price": "49.94",
+      "category": "History",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427065",
+      "updated_at": "2025-11-18T13:58:00.427066"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 39,
+    "fields": {
+      "title": "Book Title 39",
+      "author": "Christopher Moore",
+      "published_date": "2023-12-20",
+      "isbn": "9780000000039",
+      "price": "67.93",
+      "category": "Thriller",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427076",
+      "updated_at": "2025-11-18T13:58:00.427078"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 40,
+    "fields": {
+      "title": "Book Title 40",
+      "author": "Matthew Martin",
+      "published_date": "2023-10-01",
+      "isbn": "9780000000040",
+      "price": "29.93",
+      "category": "Biography",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427087",
+      "updated_at": "2025-11-18T13:58:00.427088"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 41,
+    "fields": {
+      "title": "Book Title 41",
+      "author": "Mary Thomas",
+      "published_date": "2020-12-06",
+      "isbn": "9780000000041",
+      "price": "83.74",
+      "category": "Mystery",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427096",
+      "updated_at": "2025-11-18T13:58:00.427098"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 42,
+    "fields": {
+      "title": "Book Title 42",
+      "author": "Emily Williams",
+      "published_date": "2023-04-15",
+      "isbn": "9780000000042",
+      "price": "88.54",
+      "category": "Fantasy",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427106",
+      "updated_at": "2025-11-18T13:58:00.427107"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 43,
+    "fields": {
+      "title": "Book Title 43",
+      "author": "John Smith",
+      "published_date": "2022-11-20",
+      "isbn": "9780000000043",
+      "price": "22.97",
+      "category": "Technology",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427115",
+      "updated_at": "2025-11-18T13:58:00.427117"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 44,
+    "fields": {
+      "title": "Book Title 44",
+      "author": "James Taylor",
+      "published_date": "2021-03-07",
+      "isbn": "9780000000044",
+      "price": "85.70",
+      "category": "Technology",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427126",
+      "updated_at": "2025-11-18T13:58:00.427128"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 45,
+    "fields": {
+      "title": "Book Title 45",
+      "author": "John Smith",
+      "published_date": "2020-07-31",
+      "isbn": "9780000000045",
+      "price": "82.49",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427136",
+      "updated_at": "2025-11-18T13:58:00.427138"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 46,
+    "fields": {
+      "title": "Book Title 46",
+      "author": "Christopher Moore",
+      "published_date": "2020-08-14",
+      "isbn": "9780000000046",
+      "price": "31.79",
+      "category": "Fantasy",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427146",
+      "updated_at": "2025-11-18T13:58:00.427148"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 47,
+    "fields": {
+      "title": "Book Title 47",
+      "author": "Mary Thomas",
+      "published_date": "2023-10-17",
+      "isbn": "9780000000047",
+      "price": "46.05",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427157",
+      "updated_at": "2025-11-18T13:58:00.427158"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 48,
+    "fields": {
+      "title": "Book Title 48",
+      "author": "John Smith",
+      "published_date": "2020-05-17",
+      "isbn": "9780000000048",
+      "price": "83.63",
+      "category": "Mystery",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427166",
+      "updated_at": "2025-11-18T13:58:00.427167"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 49,
+    "fields": {
+      "title": "Book Title 49",
+      "author": "Patricia Jackson",
+      "published_date": "2021-12-26",
+      "isbn": "9780000000049",
+      "price": "87.30",
+      "category": "Technology",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427175",
+      "updated_at": "2025-11-18T13:58:00.427177"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 50,
+    "fields": {
+      "title": "Book Title 50",
+      "author": "James Taylor",
+      "published_date": "2023-04-03",
+      "isbn": "9780000000050",
+      "price": "82.00",
+      "category": "Non-Fiction",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427185",
+      "updated_at": "2025-11-18T13:58:00.427187"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 51,
+    "fields": {
+      "title": "Book Title 51",
+      "author": "Daniel White",
+      "published_date": "2023-12-10",
+      "isbn": "9780000000051",
+      "price": "44.05",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427195",
+      "updated_at": "2025-11-18T13:58:00.427196"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 52,
+    "fields": {
+      "title": "Book Title 52",
+      "author": "Nancy Harris",
+      "published_date": "2022-01-07",
+      "isbn": "9780000000052",
+      "price": "66.74",
+      "category": "Thriller",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427207",
+      "updated_at": "2025-11-18T13:58:00.427208"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 53,
+    "fields": {
+      "title": "Book Title 53",
+      "author": "Patricia Jackson",
+      "published_date": "2022-08-19",
+      "isbn": "9780000000053",
+      "price": "29.53",
+      "category": "Technology",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427216",
+      "updated_at": "2025-11-18T13:58:00.427218"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 54,
+    "fields": {
+      "title": "Book Title 54",
+      "author": "Nancy Harris",
+      "published_date": "2023-03-04",
+      "isbn": "9780000000054",
+      "price": "24.55",
+      "category": "Technology",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427226",
+      "updated_at": "2025-11-18T13:58:00.427228"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 55,
+    "fields": {
+      "title": "Book Title 55",
+      "author": "Sarah Davis",
+      "published_date": "2020-09-21",
+      "isbn": "9780000000055",
+      "price": "74.08",
+      "category": "Mystery",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427238",
+      "updated_at": "2025-11-18T13:58:00.427240"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 56,
+    "fields": {
+      "title": "Book Title 56",
+      "author": "James Taylor",
+      "published_date": "2022-08-02",
+      "isbn": "9780000000056",
+      "price": "34.69",
+      "category": "Romance",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427248",
+      "updated_at": "2025-11-18T13:58:00.427250"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 57,
+    "fields": {
+      "title": "Book Title 57",
+      "author": "Lisa Anderson",
+      "published_date": "2021-12-05",
+      "isbn": "9780000000057",
+      "price": "63.73",
+      "category": "Technology",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427258",
+      "updated_at": "2025-11-18T13:58:00.427259"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 58,
+    "fields": {
+      "title": "Book Title 58",
+      "author": "James Taylor",
+      "published_date": "2020-08-04",
+      "isbn": "9780000000058",
+      "price": "97.95",
+      "category": "Fiction",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427267",
+      "updated_at": "2025-11-18T13:58:00.427269"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 59,
+    "fields": {
+      "title": "Book Title 59",
+      "author": "Robert Johnson",
+      "published_date": "2023-04-16",
+      "isbn": "9780000000059",
+      "price": "14.11",
+      "category": "Science",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427277",
+      "updated_at": "2025-11-18T13:58:00.427279"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 60,
+    "fields": {
+      "title": "Book Title 60",
+      "author": "Christopher Moore",
+      "published_date": "2021-02-20",
+      "isbn": "9780000000060",
+      "price": "35.72",
+      "category": "Science",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427287",
+      "updated_at": "2025-11-18T13:58:00.427289"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 61,
+    "fields": {
+      "title": "Book Title 61",
+      "author": "Nancy Harris",
+      "published_date": "2022-06-01",
+      "isbn": "9780000000061",
+      "price": "21.88",
+      "category": "Non-Fiction",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427297",
+      "updated_at": "2025-11-18T13:58:00.427298"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 62,
+    "fields": {
+      "title": "Book Title 62",
+      "author": "Nancy Harris",
+      "published_date": "2020-09-20",
+      "isbn": "9780000000062",
+      "price": "20.16",
+      "category": "Non-Fiction",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427307",
+      "updated_at": "2025-11-18T13:58:00.427308"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 63,
+    "fields": {
+      "title": "Book Title 63",
+      "author": "Emily Williams",
+      "published_date": "2021-06-10",
+      "isbn": "9780000000063",
+      "price": "19.67",
+      "category": "History",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427317",
+      "updated_at": "2025-11-18T13:58:00.427319"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 64,
+    "fields": {
+      "title": "Book Title 64",
+      "author": "John Smith",
+      "published_date": "2022-06-03",
+      "isbn": "9780000000064",
+      "price": "63.03",
+      "category": "History",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427327",
+      "updated_at": "2025-11-18T13:58:00.427328"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 65,
+    "fields": {
+      "title": "Book Title 65",
+      "author": "Matthew Martin",
+      "published_date": "2020-10-12",
+      "isbn": "9780000000065",
+      "price": "11.40",
+      "category": "History",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427339",
+      "updated_at": "2025-11-18T13:58:00.427341"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 66,
+    "fields": {
+      "title": "Book Title 66",
+      "author": "James Taylor",
+      "published_date": "2022-01-13",
+      "isbn": "9780000000066",
+      "price": "75.40",
+      "category": "Non-Fiction",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427350",
+      "updated_at": "2025-11-18T13:58:00.427351"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 67,
+    "fields": {
+      "title": "Book Title 67",
+      "author": "Daniel White",
+      "published_date": "2022-12-03",
+      "isbn": "9780000000067",
+      "price": "37.59",
+      "category": "Thriller",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427359",
+      "updated_at": "2025-11-18T13:58:00.427361"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 68,
+    "fields": {
+      "title": "Book Title 68",
+      "author": "Jane Doe",
+      "published_date": "2021-04-25",
+      "isbn": "9780000000068",
+      "price": "43.19",
+      "category": "Technology",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427370",
+      "updated_at": "2025-11-18T13:58:00.427371"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 69,
+    "fields": {
+      "title": "Book Title 69",
+      "author": "Christopher Moore",
+      "published_date": "2020-07-03",
+      "isbn": "9780000000069",
+      "price": "93.21",
+      "category": "Fantasy",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427380",
+      "updated_at": "2025-11-18T13:58:00.427381"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 70,
+    "fields": {
+      "title": "Book Title 70",
+      "author": "Lisa Anderson",
+      "published_date": "2021-01-14",
+      "isbn": "9780000000070",
+      "price": "16.46",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427391",
+      "updated_at": "2025-11-18T13:58:00.427393"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 71,
+    "fields": {
+      "title": "Book Title 71",
+      "author": "Lisa Anderson",
+      "published_date": "2022-09-12",
+      "isbn": "9780000000071",
+      "price": "91.02",
+      "category": "Thriller",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427401",
+      "updated_at": "2025-11-18T13:58:00.427403"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 72,
+    "fields": {
+      "title": "Book Title 72",
+      "author": "Emily Williams",
+      "published_date": "2023-11-24",
+      "isbn": "9780000000072",
+      "price": "86.80",
+      "category": "Romance",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427411",
+      "updated_at": "2025-11-18T13:58:00.427413"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 73,
+    "fields": {
+      "title": "Book Title 73",
+      "author": "Nancy Harris",
+      "published_date": "2020-11-03",
+      "isbn": "9780000000073",
+      "price": "25.77",
+      "category": "History",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427421",
+      "updated_at": "2025-11-18T13:58:00.427422"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 74,
+    "fields": {
+      "title": "Book Title 74",
+      "author": "James Taylor",
+      "published_date": "2020-03-29",
+      "isbn": "9780000000074",
+      "price": "64.59",
+      "category": "Romance",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427431",
+      "updated_at": "2025-11-18T13:58:00.427433"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 75,
+    "fields": {
+      "title": "Book Title 75",
+      "author": "Patricia Jackson",
+      "published_date": "2023-08-09",
+      "isbn": "9780000000075",
+      "price": "62.26",
+      "category": "Romance",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427442",
+      "updated_at": "2025-11-18T13:58:00.427443"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 76,
+    "fields": {
+      "title": "Book Title 76",
+      "author": "Michael Brown",
+      "published_date": "2020-10-14",
+      "isbn": "9780000000076",
+      "price": "26.37",
+      "category": "History",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427453",
+      "updated_at": "2025-11-18T13:58:00.427455"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 77,
+    "fields": {
+      "title": "Book Title 77",
+      "author": "Nancy Harris",
+      "published_date": "2022-08-19",
+      "isbn": "9780000000077",
+      "price": "30.66",
+      "category": "Technology",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427463",
+      "updated_at": "2025-11-18T13:58:00.427465"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 78,
+    "fields": {
+      "title": "Book Title 78",
+      "author": "David Wilson",
+      "published_date": "2022-06-01",
+      "isbn": "9780000000078",
+      "price": "39.38",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427474",
+      "updated_at": "2025-11-18T13:58:00.427476"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 79,
+    "fields": {
+      "title": "Book Title 79",
+      "author": "Robert Johnson",
+      "published_date": "2020-05-02",
+      "isbn": "9780000000079",
+      "price": "96.83",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427484",
+      "updated_at": "2025-11-18T13:58:00.427486"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 80,
+    "fields": {
+      "title": "Book Title 80",
+      "author": "Michael Brown",
+      "published_date": "2023-10-30",
+      "isbn": "9780000000080",
+      "price": "55.90",
+      "category": "Fantasy",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427494",
+      "updated_at": "2025-11-18T13:58:00.427497"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 81,
+    "fields": {
+      "title": "Book Title 81",
+      "author": "Sarah Davis",
+      "published_date": "2020-06-14",
+      "isbn": "9780000000081",
+      "price": "82.17",
+      "category": "Science",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427506",
+      "updated_at": "2025-11-18T13:58:00.427507"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 82,
+    "fields": {
+      "title": "Book Title 82",
+      "author": "Patricia Jackson",
+      "published_date": "2021-05-22",
+      "isbn": "9780000000082",
+      "price": "73.37",
+      "category": "Mystery",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427516",
+      "updated_at": "2025-11-18T13:58:00.427517"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 83,
+    "fields": {
+      "title": "Book Title 83",
+      "author": "Jane Doe",
+      "published_date": "2022-02-26",
+      "isbn": "9780000000083",
+      "price": "82.90",
+      "category": "Mystery",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427526",
+      "updated_at": "2025-11-18T13:58:00.427528"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 84,
+    "fields": {
+      "title": "Book Title 84",
+      "author": "Michael Brown",
+      "published_date": "2020-02-06",
+      "isbn": "9780000000084",
+      "price": "63.36",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427536",
+      "updated_at": "2025-11-18T13:58:00.427538"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 85,
+    "fields": {
+      "title": "Book Title 85",
+      "author": "Michael Brown",
+      "published_date": "2022-02-09",
+      "isbn": "9780000000085",
+      "price": "22.96",
+      "category": "Fantasy",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427546",
+      "updated_at": "2025-11-18T13:58:00.427548"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 86,
+    "fields": {
+      "title": "Book Title 86",
+      "author": "Christopher Moore",
+      "published_date": "2020-08-30",
+      "isbn": "9780000000086",
+      "price": "95.47",
+      "category": "Romance",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427558",
+      "updated_at": "2025-11-18T13:58:00.427559"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 87,
+    "fields": {
+      "title": "Book Title 87",
+      "author": "Patricia Jackson",
+      "published_date": "2020-03-27",
+      "isbn": "9780000000087",
+      "price": "59.74",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427568",
+      "updated_at": "2025-11-18T13:58:00.427569"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 88,
+    "fields": {
+      "title": "Book Title 88",
+      "author": "Michael Brown",
+      "published_date": "2022-04-08",
+      "isbn": "9780000000088",
+      "price": "64.26",
+      "category": "Romance",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427577",
+      "updated_at": "2025-11-18T13:58:00.427579"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 89,
+    "fields": {
+      "title": "Book Title 89",
+      "author": "Daniel White",
+      "published_date": "2021-10-18",
+      "isbn": "9780000000089",
+      "price": "56.78",
+      "category": "Science",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427587",
+      "updated_at": "2025-11-18T13:58:00.427588"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 90,
+    "fields": {
+      "title": "Book Title 90",
+      "author": "Jane Doe",
+      "published_date": "2021-11-21",
+      "isbn": "9780000000090",
+      "price": "64.52",
+      "category": "Thriller",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427597",
+      "updated_at": "2025-11-18T13:58:00.427599"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 91,
+    "fields": {
+      "title": "Book Title 91",
+      "author": "Jane Doe",
+      "published_date": "2023-08-15",
+      "isbn": "9780000000091",
+      "price": "63.54",
+      "category": "Thriller",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427610",
+      "updated_at": "2025-11-18T13:58:00.427611"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 92,
+    "fields": {
+      "title": "Book Title 92",
+      "author": "Lisa Anderson",
+      "published_date": "2020-06-13",
+      "isbn": "9780000000092",
+      "price": "36.49",
+      "category": "Fiction",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427619",
+      "updated_at": "2025-11-18T13:58:00.427621"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 93,
+    "fields": {
+      "title": "Book Title 93",
+      "author": "Michael Brown",
+      "published_date": "2023-01-02",
+      "isbn": "9780000000093",
+      "price": "61.04",
+      "category": "Mystery",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427631",
+      "updated_at": "2025-11-18T13:58:00.427633"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 94,
+    "fields": {
+      "title": "Book Title 94",
+      "author": "Patricia Jackson",
+      "published_date": "2022-03-25",
+      "isbn": "9780000000094",
+      "price": "80.62",
+      "category": "Fiction",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427641",
+      "updated_at": "2025-11-18T13:58:00.427643"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 95,
+    "fields": {
+      "title": "Book Title 95",
+      "author": "Jane Doe",
+      "published_date": "2022-02-04",
+      "isbn": "9780000000095",
+      "price": "63.63",
+      "category": "Mystery",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427652",
+      "updated_at": "2025-11-18T13:58:00.427653"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 96,
+    "fields": {
+      "title": "Book Title 96",
+      "author": "Daniel White",
+      "published_date": "2020-02-02",
+      "isbn": "9780000000096",
+      "price": "98.20",
+      "category": "Science",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427662",
+      "updated_at": "2025-11-18T13:58:00.427663"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 97,
+    "fields": {
+      "title": "Book Title 97",
+      "author": "Lisa Anderson",
+      "published_date": "2023-10-14",
+      "isbn": "9780000000097",
+      "price": "63.55",
+      "category": "Fantasy",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427749",
+      "updated_at": "2025-11-18T13:58:00.427751"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 98,
+    "fields": {
+      "title": "Book Title 98",
+      "author": "Michael Brown",
+      "published_date": "2021-01-11",
+      "isbn": "9780000000098",
+      "price": "97.52",
+      "category": "Science",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427761",
+      "updated_at": "2025-11-18T13:58:00.427762"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 99,
+    "fields": {
+      "title": "Book Title 99",
+      "author": "David Wilson",
+      "published_date": "2022-11-27",
+      "isbn": "9780000000099",
+      "price": "97.45",
+      "category": "Biography",
+      "is_available": true,
+      "created_at": "2025-11-18T13:58:00.427771",
+      "updated_at": "2025-11-18T13:58:00.427773"
+    }
+  },
+  {
+    "model": "books.book",
+    "pk": 100,
+    "fields": {
+      "title": "Book Title 100",
+      "author": "Patricia Jackson",
+      "published_date": "2023-01-07",
+      "isbn": "9780000000100",
+      "price": "87.05",
+      "category": "Science",
+      "is_available": false,
+      "created_at": "2025-11-18T13:58:00.427781",
+      "updated_at": "2025-11-18T13:58:00.427783"
+    }
+  }
+]
